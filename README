@@ -1,3 +1,15 @@
+marc-os fork
+------------
+This is slstatus 1.1 from https://git.suckless.org/slstatus, patched and configured for marc-os
+(https://github.com/mscamargo/marc-os.sh). Each change is its own commit
+on top of the upstream tag:
+
+- ram_used reports total minus available memory, like free(1)
+- config.h: the marc-os colors, fonts and keys
+
+Upstream releases are merged in, never rebased, so marc-os can pin commits.
+
+
 slstatus - suckless status
 ==========================
 slstatus is a small tool for providing system status information to other
